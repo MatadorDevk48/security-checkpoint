@@ -1,0 +1,25 @@
+# Compiled class files
+target/
+.gradle/
+build/
+
+# Package Files
+*.jar
+*.war
+*.ear
+
+# Log files
+*.log
+logs/
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+.project
+.classpath
+.settings/
+.ds_store
+*.swp
+*.bak
+*.orig
